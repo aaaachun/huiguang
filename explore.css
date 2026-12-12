@@ -165,3 +165,27 @@ aside #rooms button.active:hover{color:white}
  .tabs{top:58px;left:50%}.tabs button{padding:6px 9px}
  #wait img{display:none}
 }
+/* The preset browser stays usable while geometry streams. */
+.ready #wait{visibility:hidden}
+.preview canvas,.preview #help,.preview .tools,.preview #wait img,.preview #wait a{display:none}
+.preview #still{display:block;padding:98px 210px 111px 33px}
+.preview #wait{inset:auto 32px 26px auto;width:min(317px,45vw);display:block;border:1px solid var(--line);border-radius:10px;background:#061525df;backdrop-filter:blur(14px);padding:8px 14px 13px}
+.preview #wait .splash{display:flex;flex-flow:row wrap;align-items:center;gap:6px;justify-content:space-between;font-size:13px;letter-spacing:.03em}
+.preview #wait .track{width:100%;order:3;height:3px;border-radius:2px;overflow:hidden}
+.preview #seeStill{font-size:12px;padding:7px 0}
+.preview #load{color:var(--fg)}
+.preview #wait nav{gap:0}
+@media(max-width:760px),(max-height:500px){
+ .preview #wait{top:calc(max(15px,env(safe-area-inset-top)) + 109px);left:50%;right:auto;bottom:auto;width:min(88vw,348px);padding:3px 14px 10px;transform:translateX(-50%)}
+ .preview #wait .splash{font-size:12px;gap:3px}
+ .preview #still{padding:calc(max(15px,env(safe-area-inset-top)) + 170px) 10px calc(158px + env(safe-area-inset-bottom))}
+ .preview #blurb{max-width:90vw}
+}
+@media(max-height:500px) and (min-width:540px){
+ .preview #wait{inset:auto max(16px,env(safe-area-inset-right)) 53px auto;transform:none;width:265px}
+ .preview #still{padding:54px 10px 102px}
+}
+@media(max-height:550px) and (max-width:539px){
+ .preview #wait{top:108px}.preview #still{padding:152px 10px 110px}
+ .preview #blurb,.preview #readout{display:none}
+}
